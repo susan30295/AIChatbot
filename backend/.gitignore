@@ -1,0 +1,9 @@
+# 依賴模組
+/node_modules
+
+# 環境變數與敏感資訊
+.env
+*.env
+
+# 系統檔案
+.DS_Store
